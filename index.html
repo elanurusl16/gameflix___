@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html -->
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b1b">
+  <title>GameFlix — Oyun modunu bul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./index_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./index_files/styles.css">
+  <script src="./index_files/app.js" defer=""></script>
+</head>
+<body>
+  <section class="entry-screen" id="entryScreen" hidden="">
+    <div class="entry-left">
+      <a class="brand" href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#"><span class="brand-mark">✦</span><span>Game<span>Flix</span></span></a>
+      <div class="entry-content">
+        <span class="eyebrow"><i></i> ARKADAŞLARIN BURADA</span>
+        <h1>Bir oyun aç.<br><span>Modunu bul.</span></h1>
+        <p>Birlikte oynayacağın insanları bul, favorilerini sakla ve rövanşa hazır ol.</p>
+        <form id="entryForm" class="entry-form">
+          <label>Oyuncu adın<input name="nickname" required="" maxlength="20" placeholder="Örn. NeonKedi" autocomplete="nickname"></label>
+          <label>E-posta adresin<input name="email" type="email" required="" placeholder="oyuncu@ornek.com" autocomplete="email"></label>
+          <button class="button button-pink" type="submit">GameFlix'e gir <span>→</span></button>
+          <button class="guest-link" id="guestLogin" type="button">Hesap oluşturmadan keşfet</button>
+          <small>Bu sürüm demo giriş kullanır; bilgilerin bu tarayıcıda kalır.</small>
+        </form>
+      </div>
+      <span class="entry-foot">Oyun aç. Arkadaşını çağır. Rövanşı al. ✦</span>
+    </div>
+    <div class="entry-art" aria-hidden="true">
+      <div class="entry-halo"></div><div class="entry-spark spark-one">✦</div><div class="entry-spark spark-two">✧</div>
+      <div class="entry-console">🎮</div><div class="entry-copy"><span>GAMEFLIX ARCADE</span><h2>Azıcık mola,<br><em>bolca eğlence.</em></h2><div class="entry-pills"><i>UNO Neon</i><i>Tabu Turbo</i><i>Kafa Topu</i></div></div>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <a class="brand" href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#home" aria-label="GameFlix ana sayfa"><span class="brand-mark">✦</span><span>Game<span>Flix</span></span></a>
+    <nav class="nav-links" aria-label="Ana menü"><a href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#games">Keşfet</a><a href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#friends">Arkadaşlar</a><a href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#favorites">Favoriler</a></nav>
+    <div class="header-actions">
+      <label class="search-field"><span>⌕</span><input id="gameSearch" placeholder="Oyun ara..." aria-label="Oyun ara"></label>
+      <button class="user-button" id="userButton"><span class="user-avatar" id="userAvatar">E</span><span id="userLabel">Eloscuk</span></button>
+    </div>
+  </header>
+
+  <main class="layout" id="home">
+    <section class="welcome-block">
+      <div><div class="eyebrow"><i></i> OYUN MODUNU BUL</div><h1>Bugün hangi <span>dünyaya</span> dalıyoruz?</h1><p>Biraz kafa dağıt, biraz da tatlı rekabete gir.</p></div>
+      <div class="welcome-mark">✳</div>
+    </section>
+
+    <section class="hero-card">
+      <div class="hero-visual"><div class="hero-grid"></div><span class="hero-orbit">🪐</span><span class="hero-label">GÜNÜN<br>OYUNU</span><span class="hero-squiggle">✦</span></div>
+      <div class="hero-details"><div class="hero-kicker"><span>✧ ÖNE ÇIKAN</span><span>★ 4.9 · 2.4k oyuncu</span></div><h2>UNO Neon</h2><p>Renk ve sayıları eşleştir. Son kartını ilk atan masayı alır!</p><div class="hero-tags"><span>Kart · Rekabet</span><span>5–10 dk</span><span>1–4 oyuncu</span></div><div class="hero-buttons"><button class="button button-pink" data-launch="uno">Şimdi oyna <span>→</span></button><button class="button button-outline" data-favorite="uno">♡ Favoriye ekle</button></div></div>
+    </section>
+
+    <section class="resume-card" id="resumeCard"><div class="resume-icon">▶</div><div class="resume-copy"><b>Kaldığın yerden devam et</b><span id="resumeLabel">Yeni bir oyun seç, maceran burada görünür.</span></div><div class="resume-meter"><div><span>İlerlemen</span><b id="resumePercent">0%</b></div><div class="meter"><i id="resumeMeter" style="width: 0%;"></i></div></div><button class="button button-quiet" id="resumeButton" disabled="">Devam et →</button></section>
+
+    <section class="section-block" id="games">
+      <div class="section-heading"><div><span class="eyebrow">OYUN LOBİSİ</span><h2>Birini seç, hemen başla <b>✦</b></h2></div><span class="section-note" id="gameCount">7 oyun</span></div>
+      <div class="filter-row" id="filters"><button class="filter-chip active" data-kind="all">Tümü</button><button class="filter-chip" data-kind="party">🎉 Parti</button><button class="filter-chip" data-kind="sports">⚽ Spor</button><button class="filter-chip" data-kind="quick">⚡ Hızlı</button><button class="filter-chip" data-kind="brain">🧠 Zihin</button></div>
+      <div class="game-grid" id="gameGrid"><article class="game-card" data-open-game="uno" tabindex="0" role="button" aria-label="UNO Neon oyununu aç"><div class="game-cover cover-uno"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">🃏</span><button class="favorite-button " data-favorite="uno" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>UNO Neon</h3><span>★ 4.9</span></div><p>Renkleri ve sayıları eşleştir. Son kartını ilk atan turu kazanır.</p><div class="game-meta"><span>◷ 5–10 dk</span><span>♟ 1–4 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Kart · Parti</span><button class="play-button" data-launch="uno">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="taboo" tabindex="0" role="button" aria-label="Tabu Turbo oyununu aç"><div class="game-cover cover-tabu"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">🗣️</span><button class="favorite-button " data-favorite="taboo" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Tabu Turbo</h3><span>★ 4.7</span></div><p>Yasaklı kelimeleri kullanmadan takımına anlat. Süre bitmeden puanı topla.</p><div class="game-meta"><span>◷ 1 dk tur</span><span>♟ 2+ oyuncu</span></div><div class="game-bottom"><span class="game-kind">Kelime · Parti</span><button class="play-button" data-launch="taboo">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="headball" tabindex="0" role="button" aria-label="Neon Kafa Topu oyununu aç"><div class="game-cover cover-ball"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">⚽</span><button class="favorite-button " data-favorite="headball" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Neon Kafa Topu</h3><span>★ 4.8</span></div><p>Neon sahaya çık, zıpla, şut çek ve rakibinden fazla gol at.</p><div class="game-meta"><span>◷ 45 sn maç</span><span>♟ 1–2 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Futbol · Refleks</span><button class="play-button" data-launch="headball">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="portal" tabindex="0" role="button" aria-label="Portal Koşusu oyununu aç"><div class="game-cover cover-portal"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">🌀</span><button class="favorite-button " data-favorite="portal" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Portal Koşusu</h3><span>★ 4.7</span></div><p>Parlayan portalları yakala. Her doğru dokunuş bir puan!</p><div class="game-meta"><span>◷ 20 sn tur</span><span>♟ 1–4 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Refleks</span><button class="play-button" data-launch="portal">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="memory" tabindex="0" role="button" aria-label="Yıldız İzleri oyununu aç"><div class="game-cover cover-memory"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">🌟</span><button class="favorite-button " data-favorite="memory" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Yıldız İzleri</h3><span>★ 4.7</span></div><p>Kartları çevir, aynı yıldız çiftlerini bul ve hamle rekoru kır.</p><div class="game-meta"><span>◷ 3–5 dk</span><span>♟ 1 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Hafıza</span><button class="play-button" data-launch="memory">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="duel" tabindex="0" role="button" aria-label="Kıvılcım Düellosu oyununu aç"><div class="game-cover cover-duel"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">✖️</span><button class="favorite-button " data-favorite="duel" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Kıvılcım Düellosu</h3><span>★ 4.7</span></div><p>Sırayla hamle yap. Üç sembolünü yan yana getiren kazanır.</p><div class="game-meta"><span>◷ 2 dk</span><span>♟ 2 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Strateji · Düello</span><button class="play-button" data-launch="duel">▶ Oyna</button></div></div></article><article class="game-card" data-open-game="word" tabindex="0" role="button" aria-label="Kelime Kıvılcımı oyununu aç"><div class="game-cover cover-words"><span class="cover-type">🎮 OYNANABİLİR</span><span class="cover-emoji">🔤</span><button class="favorite-button " data-favorite="word" aria-label="Favoriye ekle">♡</button></div><div class="game-info"><div class="game-title-line"><h3>Kelime Kıvılcımı</h3><span>★ 4.7</span></div><p>Karışık harflerden gizli kelimeyi bul, seri cevaplarla puanını yükselt.</p><div class="game-meta"><span>◷ 2 dk</span><span>♟ 1–2 oyuncu</span></div><div class="game-bottom"><span class="game-kind">Kelime · Zihin</span><button class="play-button" data-launch="word">▶ Oyna</button></div></div></article></div><div class="no-results" id="noResults" hidden="">Bu aramayla eşleşen bir oyun yok.</div>
+    </section>
+
+    <section class="section-block friends-block" id="friends">
+      <div class="section-heading"><div><span class="eyebrow">EKİBİNİ TOPLA</span><h2>Arkadaşlarını bul <b>✦</b></h2></div><div class="friend-code">Oyuncu kodun <strong id="friendCode">@Eloscuk</strong><button id="copyCode">Kopyala</button></div></div>
+      <div class="friends-grid">
+        <div class="surface friend-search-panel"><label for="friendSearch">Oyuncu adıyla ara</label><div class="friend-search-row"><input id="friendSearch" placeholder="Örn. PixelPerisi"><button class="button button-cyan" id="searchFriends">Ara</button></div><p>Arkadaş ekle, sonra herhangi bir oyundan davet et.</p><div id="friendSuggestions" class="friend-list"><div class="friend-row"><span class="friend-avatar">🌙</span><span class="friend-name"><b>PixelPerisi</b><span>@pixelperisi · Çevrimiçi</span></span><button class="friend-action " data-add-friend="PixelPerisi">＋ Ekle</button></div><div class="friend-row"><span class="friend-avatar">🪐</span><span class="friend-name"><b>MaviKomet</b><span>@mavikomet · Çevrimdışı</span></span><button class="friend-action " data-add-friend="MaviKomet">＋ Ekle</button></div><div class="friend-row"><span class="friend-avatar">🎧</span><span class="friend-name"><b>RetroTilki</b><span>@retrotilki · Çevrimiçi</span></span><button class="friend-action " data-add-friend="RetroTilki">＋ Ekle</button></div><div class="friend-row"><span class="friend-avatar">⚡</span><span class="friend-name"><b>NeonKedi</b><span>@neonkedi · Çevrimdışı</span></span><button class="friend-action " data-add-friend="NeonKedi">＋ Ekle</button></div></div></div>
+        <div class="surface friend-list-panel"><div class="friend-list-head"><b>Arkadaş listen</b><span id="friendCount">0 kişi</span></div><div id="myFriends" class="friend-list"></div><p id="friendsEmpty" class="empty-copy">Listen şimdilik boş. Bir oyuncu ara ve ekle 🎮</p></div>
+      </div>
+    </section>
+
+    <section class="section-block" id="favorites">
+      <div class="section-heading"><div><span class="eyebrow">KAYDETTİKLERİN</span><h2>Favori oyunların <b>♥</b></h2></div></div>
+      <div class="game-grid" id="favoriteGrid"></div><p class="empty-copy" id="favoriteEmpty">Kalp simgesine dokun; favorilerin burada sıralansın.</p>
+    </section>
+
+    <section class="challenge-card"><div><span class="eyebrow">GÜNLÜK MİNİ MEYDAN OKUMA</span><h2>5 dakikalık kahve molası <b>☕</b></h2><p>Refleksini ve hafızanı test et. Skorların otomatik kaydedilir.</p></div><div class="challenge-actions"><button class="button button-cyan" data-launch="portal">Portal refleksi</button><button class="button button-outline" data-launch="memory">Hafıza turu</button></div></section>
+    <footer class="footer"><a class="brand" href="file:///C:/Users/Elanur%20Uslu/OneDrive/Belgeler/ChatGPT/gameflix/index.html#home"><span class="brand-mark">✦</span><span>Game<span>Flix</span></span></a><span>Oyun aç. Arkadaşını çağır. Rövanşı al.</span><span>© 2026 GameFlix</span></footer>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden=""><section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-x" id="modalClose" aria-label="Kapat">×</button><div id="modalContent"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+</body></html>
